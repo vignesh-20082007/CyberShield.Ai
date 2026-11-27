@@ -1,0 +1,166 @@
+:root {
+  --bg-dark: #030712;
+  --bg-deep-blue: #060e22;
+  --bg-card: rgba(10, 18, 38, 0.85);
+  --bg-card-hover: rgba(16, 28, 56, 0.9);
+  --border-color: rgba(56, 189, 248, 0.18);
+  --accent-cyan: #06b6d4;
+  --accent-emerald: #10b981;
+  --accent-blue: #3b82f6;
+  --accent-red: #ef4444;
+  --accent-amber: #f59e0b;
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+body {
+  background-color: #030712;
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Deep dark blue and black background overlaid with subtle geometric glowing blue wireframe grid */
+.cyber-grid-bg {
+  background-color: #030712;
+  background-image: 
+    /* Ambient neon glow spots */
+    radial-gradient(circle at 50% 0%, rgba(6, 182, 212, 0.16) 0%, transparent 60%),
+    radial-gradient(circle at 85% 20%, rgba(59, 130, 246, 0.14) 0%, transparent 50%),
+    radial-gradient(circle at 15% 70%, rgba(14, 165, 233, 0.12) 0%, transparent 50%),
+    /* Major geometric grid (160px) */
+    linear-gradient(to right, rgba(6, 182, 212, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 182, 212, 0.15) 1px, transparent 1px),
+    /* Minor geometric wireframe grid (32px) */
+    linear-gradient(to right, rgba(30, 64, 175, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 64, 175, 0.18) 1px, transparent 1px),
+    /* Deep dark midnight blue to obsidian black base */
+    linear-gradient(180deg, #060e22 0%, #030712 40%, #02040a 100%);
+  background-size: 
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    160px 160px,
+    160px 160px,
+    32px 32px,
+    32px 32px,
+    100% 100%;
+  background-attachment: fixed;
+  background-position: center top;
+  position: relative;
+}
+
+/* Geometric wireframe vignette and depth */
+.cyber-grid-bg::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(ellipse at center, transparent 20%, rgba(2, 4, 10, 0.75) 100%),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 31px,
+      rgba(6, 182, 212, 0.02) 32px
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Custom Cyber Aesthetics */
+.cyber-glow {
+  box-shadow: 0 0 25px rgba(6, 182, 212, 0.18), inset 0 0 15px rgba(6, 182, 212, 0.04);
+}
+
+.cyber-glow-emerald {
+  box-shadow: 0 0 25px rgba(16, 185, 129, 0.22), inset 0 0 15px rgba(16, 185, 129, 0.04);
+}
+
+.cyber-glow-red {
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.25), inset 0 0 15px rgba(239, 68, 68, 0.05);
+}
+
+.cyber-border {
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.cyber-card {
+  background: linear-gradient(135deg, rgba(10, 18, 38, 0.88) 0%, rgba(6, 12, 26, 0.82) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  position: relative;
+  z-index: 1;
+}
+
+.cyber-card:hover {
+  border-color: rgba(6, 182, 212, 0.45);
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.12);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #040814;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+
+/* Radar pulse animation */
+@keyframes ping-slow {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.15); opacity: 0.4; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.animate-pulse-slow {
+  animation: ping-slow 3s infinite ease-in-out;
+}
+
+/* AI Hub bounce animation for typing indicator */
+@keyframes bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 1; }
+  40% { transform: translateY(-6px); opacity: 0.6; }
+}
+
+/* Purple glow variant for AI Hub */
+.cyber-glow-purple {
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.22), inset 0 0 15px rgba(139, 92, 246, 0.04);
+}
+
+/* Smooth fade-in for new chat messages */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.msg-appear {
+  animation: fadeInUp 0.25s ease-out forwards;
+}
+
+/* Scan line effect for terminals */
+@keyframes scanline {
+  0% { top: -100%; }
+  100% { top: 100%; }
+}
+
+/* Blinking cursor for monospace inputs */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+

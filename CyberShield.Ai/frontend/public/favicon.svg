@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#94a3b8" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="50%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Shield Frame -->
+  <path
+    d="M32 7 L51 14 V30 C51 42.5 42.5 50.5 32 54.5 C21.5 50.5 13 42.5 13 30 V14 L32 7 Z"
+    fill="url(#coreGrad)"
+    stroke="url(#silverGrad)"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 10.5 L47.5 16.3 V30 C47.5 40.3 40.5 47 32 50.6 C23.5 47 16.5 40.3 16.5 30 V16.3 L32 10.5 Z"
+    stroke="url(#cyanGrad)"
+    stroke-width="0.9"
+    opacity="0.65"
+  />
+
+  <!-- Left Wing -->
+  <path d="M21 31 C13 28 8 20 8 11 C11 16 15 19 20 21 Z" fill="url(#silverGrad)" />
+  <path d="M21 34 C12 32 7 26 6 19 C10 23 14 25 20 26 Z" fill="url(#cyanGrad)" />
+  <path d="M22 37 C14 36 9 32 8 27 C12 29 16 30 21 31 Z" fill="url(#silverGrad)" />
+
+  <!-- Right Wing -->
+  <path d="M43 31 C51 28 56 20 56 11 C53 16 49 19 44 21 Z" fill="url(#silverGrad)" />
+  <path d="M43 34 C52 32 57 26 58 19 C54 23 50 25 44 26 Z" fill="url(#cyanGrad)" />
+  <path d="M42 37 C50 36 55 32 56 27 C52 29 48 30 43 31 Z" fill="url(#silverGrad)" />
+
+  <!-- Tail Feathers -->
+  <path d="M32 59 L28 50 H36 Z" fill="url(#cyanGrad)" />
+  <path d="M26.5 56 L24 48 L29 50 Z" fill="url(#silverGrad)" />
+  <path d="M37.5 56 L40 48 L35 50 Z" fill="url(#silverGrad)" />
+
+  <!-- Eagle Head -->
+  <path
+    d="M27.5 23 C27.5 18 29.5 14.5 34 14.5 C36.5 14.5 38.5 15.8 39.5 17.5 C37.8 17.3 36.5 18 35.8 19.2 L38.5 20.2 C36.8 21.5 35.5 22.2 35.5 23.5 H27.5 Z"
+    fill="url(#cyanGrad)"
+    stroke="#e2e8f0"
+    stroke-width="0.8"
+    stroke-linejoin="round"
+  />
+  <path d="M29 16.5 L25.5 15.2 L28.5 18.2 Z" fill="#e2e8f0" />
+
+  <!-- Center Hexagon -->
+  <polygon
+    points="32,21 43,27.5 43,40.5 32,47 21,40.5 21,27.5"
+    fill="url(#coreGrad)"
+    stroke="url(#silverGrad)"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="32,23.5 40.8,28.7 40.8,39.3 32,44.5 23.2,39.3 23.2,28.7"
+    stroke="url(#cyanGrad)"
+    stroke-width="1"
+    opacity="0.85"
+  />
+
+  <!-- Stylized "Ai" Monogram -->
+  <path
+    d="M25.5 39 L29.5 28.5 H31.8 L35.8 39 H33.4 L32.6 36.6 H28.7 L27.9 39 H25.5 Z M29.3 34.6 H32 L30.65 30.8 L29.3 34.6 Z"
+    fill="#f8fafc"
+  />
+  <rect x="37" y="31.8" width="2.2" height="7.2" rx="0.6" fill="#67e8f9" />
+  <circle cx="38.1" cy="29.6" r="1.2" fill="#67e8f9" />
+</svg>
