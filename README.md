@@ -1,5 +1,5 @@
 <div align="center">
-
+<img src="frontend/public/LOGO.jpeg" alt="CyberShield-Ai Logo" width="200">
 # 🛡️ CyberShield-Ai
 ### India's First AI-Powered Cybercrime Grievance & Digital Forensics Portal
 
