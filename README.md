@@ -1,5 +1,6 @@
 <div align="center">
-![Logo](frontend/public/LOGO.jpeg)
+<img width="324" height="308" alt="WhatsApp Image 2026-11-27 at 8 57 18 PM" src="https://github.com/user-attachments/assets/07fd91ec-2544-44aa-b84d-12a887a75b14" />
+
 # 🛡️ CyberShield-Ai
 ### India's First AI-Powered Cybercrime Grievance & Digital Forensics Portal
 
