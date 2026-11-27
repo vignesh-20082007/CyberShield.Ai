@@ -1,5 +1,5 @@
 <div align="center">
-<img width="324" height="308" alt="WhatsApp Image 2026-11-27 at 8 57 18 PM" src="https://github.com/user-attachments/assets/07fd91ec-2544-44aa-b84d-12a887a75b14" />
+<img width="324" height="308" alt="WhatsApp Image 2026-11-27 at 8 57 18 PM" src="https://github.com/user-attachments/assets/30bc2d71-151d-4ba4-aac2-791e3f5a1e5b" />
 
 # 🛡️ CyberShield-Ai
 ### India's First AI-Powered Cybercrime Grievance & Digital Forensics Portal
