@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Environment & Secrets
+.env
+.env.*
+
+# Database & Vault
+*.db
+*.sqlite
+*.sqlite3
+evidence_vault/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.npmrc
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
